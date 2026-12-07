@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T02:34:24Z",
+  "generatedAt": "2026-12-07T02:46:18Z",
   "town": "Adoni",
   "businesses": [
     {
@@ -20,7 +20,7 @@
       "latitude": null,
       "longitude": null,
       "source": "insurer_star_health",
-      "lastSeenAt": "2026-12-06T02:34:24Z",
+      "lastSeenAt": "2026-12-07T02:46:18Z",
       "extra": {}
     },
     {
@@ -40,7 +40,7 @@
       "latitude": null,
       "longitude": null,
       "source": "insurer_hdfc_ergo",
-      "lastSeenAt": "2026-12-06T02:34:24Z",
+      "lastSeenAt": "2026-12-07T02:46:18Z",
       "extra": {}
     },
     {
@@ -60,7 +60,7 @@
       "latitude": null,
       "longitude": null,
       "source": "insurer_hdfc_ergo",
-      "lastSeenAt": "2026-12-06T02:34:24Z",
+      "lastSeenAt": "2026-12-07T02:46:18Z",
       "extra": {}
     },
     {
@@ -80,7 +80,7 @@
       "latitude": null,
       "longitude": null,
       "source": "insurer_icici_lombard",
-      "lastSeenAt": "2026-12-06T02:34:24Z",
+      "lastSeenAt": "2026-12-07T02:46:18Z",
       "extra": {}
     }
   ]
