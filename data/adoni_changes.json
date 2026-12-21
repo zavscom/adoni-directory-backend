@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-19T23:57:27Z",
+  "generatedAt": "2026-12-21T00:35:58Z",
   "town": "Adoni",
   "new": [],
   "updated": [],
-  "deleted": []
+  "deleted": [
+    "8fbc6cd8f74a0d537335decbfc01d50f3c120eda"
+  ]
 }
