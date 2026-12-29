@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-28T01:29:45Z",
+  "generatedAt": "2026-12-29T03:54:45Z",
   "town": "Adoni",
-  "new": [],
+  "new": [
+    {
+      "id": "b70ded5155d892fb010f6e8cdf51549751ba4198",
+      "name": "Shrinova Multi Speciality Hospital",
+      "category": "Hospital",
+      "subCategory": null,
+      "address": "15/439/1/A, Victoria Pet, Adoni",
+      "area": "15/439/1/A, Victoria Pet, Adoni",
+      "pincode": "518301",
+      "city": "Adoni",
+      "state": "Andhra Pradesh",
+      "phone": null,
+      "whatsapp": null,
+      "email": null,
+      "website": null,
+      "latitude": null,
+      "longitude": null,
+      "source": "insurer_icici_lombard",
+      "lastSeenAt": "2026-12-29T03:54:45Z",
+      "extra": {}
+    }
+  ],
   "updated": [],
   "deleted": []
 }
